@@ -1,0 +1,244 @@
+/* Grid container */
+.property-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Each property card */
+.property-card {
+    border: 1px solid #e1e1e1;
+    padding: 15px;
+    background-color: #fff;
+    transition: transform 0.2s ease-in-out;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding-bottom: 0px;
+}
+
+.property-card:hover {
+    transform: scale(1.05); /* Hover effect */
+}
+
+/* Property image styling */
+.property-image {
+    position: relative;
+    height: 200px;
+}
+
+.property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.property-status {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #00b894;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+/* Property details */
+.property-details {
+    padding: 20px 10px;
+}
+
+.property-price {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.property-location {
+    font-size: 14px;
+    color: #636e72;
+    margin-bottom: 15px;
+}
+
+.property-meta {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    color: #636e72;
+    font-size: 14px;
+}
+
+.property-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Agent details */
+.property-agent {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.agent-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.agent-info h5 {
+    margin: 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.agent-info p {
+    margin: 0;
+    font-size: 12px;
+    color: #636e72;
+}
+
+/* Action buttons */
+.property-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+.save-button,
+.details-button {
+    border: none;
+    background-color: #fff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.save-button:hover {
+    background-color: #f1f1f1;
+}
+
+.details-button {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: bold;
+}
+
+.details-button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 1024px) {
+    .property-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns for medium screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .property-grid {
+        grid-template-columns: 1fr; /* 1 column for smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .property-grid {
+        grid-template-columns: 1fr; /* 1 column for mobile */
+    }
+}
+
+.customprice{
+    font-weight: bold;
+    color: #000;
+    font-size: 18px;
+}
+/*16-sept*/
+.shs-filter-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.shs-filter-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.shs-filter-field label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.shs-filter-field select, .shs-filter-field button {
+    height: auto;
+    padding: 10px;
+}
+
+.shs-btn-primary {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.shs-btn-primary:hover {
+    background-color: #0056b3;
+}
+.shs_box_layout{
+        padding: 20px;
+    border-radius: 10px;
+    background: #fff;
+    margin-bottom: 30px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: var(--box-shadow);
+}
+.shs-price-slider input[type="range"] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 8px;
+    background: #ddd;
+    border-radius: 5px;
+    outline: none;
+    opacity: 0.7;
+    transition: opacity .15s ease-in-out;
+}
+
+.shs-price-slider input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    background: #4CAF50;
+    cursor: pointer;
+}
+
+.shs-price-values {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+select#room-type {
+    padding: 1em;
+}
+
+select#room-type td {
+    padding: 2px;
+}
+table.variations {
+    width: 100%;
+}
+.shs_main-search{
+    background: #fff;
+    padding: 20px;
+    border: 1px solid;
+    border-radius: 30px;
+}

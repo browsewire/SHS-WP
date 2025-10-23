@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//studenthouses.es/main-sitemap.xsl"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<url>
+		<loc>https://studenthouses.es/luxus_content_block/</loc>
+		<lastmod>2025-07-01T13:45:36+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://studenthouses.es/luxus_content_block/site-map/</loc>
+		<lastmod>2025-07-01T13:45:36+00:00</lastmod>
+		<image:image>
+			<image:loc>http://studenthouses.es/wp-content/uploads/2024/08/SHS-green-white-Segovia-bg-no-e1725014795710.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://studenthouses.es/luxus_content_block/header-01/</loc>
+		<lastmod>2024-08-30T10:38:22+00:00</lastmod>
+		<image:image>
+			<image:loc>https://studenthouses.es/wp-content/uploads/2024/08/SHS-green-black-bg-no-e1725013689675.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://studenthouses.es/wp-content/themes/luxus/assets/images/luxus-avatar.png</image:loc>
+		</image:image>
+	</url>
+</urlset>
